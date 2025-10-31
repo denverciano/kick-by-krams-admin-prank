@@ -1,0 +1,14 @@
+local Players = game:GetService("Players")
+local plr = Players.LocalPlayer
+
+-- Wait for LocalPlayer to exist (useful if executed very early)
+while not plr do
+    plr = Players.LocalPlayer
+    task.wait()
+end
+
+-- Optional: wait a short time (0 = immediate)
+local delaySeconds = 0
+task.wait(delaySeconds)
+
+plr:Kick("you were kicked by krams admin")
